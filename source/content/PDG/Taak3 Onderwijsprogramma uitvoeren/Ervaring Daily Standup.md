@@ -1,10 +1,8 @@
 ---
 created: 2026-12-14T10:23
-updated: 2026-12-14T10:23
+updated: 2026-12-14T10:25
 ---
 # Van beroepspraktijk naar onderwijs – De kracht van de daily stand-up
-
-**Taak 3.1**
 
 ## Aanleiding
 
